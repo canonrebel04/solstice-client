@@ -24,7 +24,8 @@ import java.util.List;
 import static meteordevelopment.meteorclient.MeteorClient.mc;
 
 public class Fonts {
-    public static final String[] BUILTIN_FONTS = {"JetBrains Mono", "Comfortaa", "Tw Cen MT", "Pixelation"};
+    // Tw Cen MT removed 2026-12-20: Monotype "all rights reserved", no embedded license held.
+    public static final String[] BUILTIN_FONTS = {"JetBrains Mono", "Comfortaa", "Pixelation"};
 
     public static String DEFAULT_FONT_FAMILY;
     public static FontFace DEFAULT_FONT;

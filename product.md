@@ -23,7 +23,7 @@ shipped jar is obfuscated. Module set and behavior are unchanged.
 
 ## Price
 
-Proposed EUR 14.99 monthly, EUR 29.99 lifetime, anchored against Corz. Not validated against buyers.
+USD lifetime-first: lifetime $14.99, supporter $39.99, monthly $6.99. Evidence in `research/pricing_purchasing_power_2026.md`. Not validated against buyers. Regional currency options set for BRL/TRY/PLN/INR/UAH but not yet confirmed on read-back.
 
 ## Payment rail
 
@@ -38,7 +38,12 @@ Merchant of record: Paddle or Stripe Managed Payments. Lemon Squeezy closed new 
 
 ## License obligation
 
-GPL-3.0 requires publishing the modified source. Plan: publish the fork source publicly and sell builds, updates, themes, and convenience.
+GPL-3.0 requires publishing the modified source — done, at `github.com/canonrebel04/solstice-client`.
+The bundled library pile is not a blocker: 10 of 13 jars are MIT/Apache/WTFPL, MinecraftAuth is
+LGPL-3.0 (compatible), and javassist is triple-licensed with Apache-2.0 selected. See
+`THIRD-PARTY-NOTICES.md` and the full analysis in `../../research/licensing_and_copyright_exposure_2026.md`.
+The genuine commercial exposure is Mojang's EULA clause that mods may not be sold for money, mitigated
+by shipping zero Mojang bytecode and carrying the mandated "NOT AN OFFICIAL MINECRAFT PRODUCT" disclaimer.
 
 ## Current state
 
