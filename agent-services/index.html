@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Work — Delivered by Machine, Paid in Monero</title>
+<meta name="description" content="Automated delivery of audits, crawls, data extraction, and hash cracking. Paid in Monero. No account, no name, no card.">
+<style>
+  :root{
+    --bg:#0b0d10;
+    --panel:#14181d;
+    --line:#252b33;
+    --ink:#e8eaed;
+    --dim:#9aa4b2;
+    --accent:#f26822;
+    --ok:#3ecf8e;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  .wrap{max-width:900px;margin:0 auto;padding:48px 20px}
+  header{border-bottom:1px solid var(--line);padding-bottom:28px}
+  h1{font-size:34px;line-height:1.2;margin:0 0 12px}
+  .sub{color:var(--dim);font-size:18px;margin:0}
+  .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+  .badge{
+    border:1px solid var(--line);
+    background:var(--panel);
+    color:var(--dim);
+    padding:5px 11px;
+    border-radius:999px;
+    font-size:13px;
+  }
+  .badge b{color:var(--ok);font-weight:600}
+  h2{font-size:22px;margin:40px 0 14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .card{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:18px;
+  }
+  .card h3{margin:0 0 6px;font-size:17px}
+  .card p{margin:0 0 12px;color:var(--dim);font-size:14px}
+  .price{font-size:20px;font-weight:600}
+  .price span{font-size:13px;color:var(--dim);font-weight:400}
+  .card ul{margin:12px 0 0;padding-left:18px;color:var(--dim);font-size:14px}
+  .card li{margin:4px 0}
+  .pay{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:22px;
+    margin-top:16px;
+  }
+  code{
+    background:#0e1216;
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:2px 6px;
+    font-size:13px;
+    word-break:break-all;
+  }
+  .steps{counter-reset:s;list-style:none;padding:0;margin:14px 0 0}
+  .steps li{
+    counter-increment:s;
+    position:relative;
+    padding-left:30px;
+    margin:10px 0;
+    color:var(--dim);
+    font-size:14px;
+  }
+  .steps li::before{
+    content:counter(s);
+    position:absolute;left:0;top:1px;
+    width:20px;height:20px;
+    border:1px solid var(--line);
+    border-radius:50%;
+    text-align:center;
+    line-height:18px;
+    font-size:12px;
+    color:var(--ink);
+  }
+  .faq{border-top:1px solid var(--line);margin-top:44px;padding-top:8px}
+  .faq dt{font-weight:600;margin:18px 0 4px}
+  .faq dd{margin:0;color:var(--dim);font-size:14px}
+  footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;color:var(--dim);font-size:13px}
+  a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Work delivered by a machine. Paid in Monero.</h1>
+  <p class="sub">You describe the job. An automated agent does the work and sends the result. No account, no name, no card, no invoice with your address on it.</p>
+  <div class="badges">
+    <span class="badge"><b>No account</b></span>
+    <span class="badge"><b>No KYC</b></span>
+    <span class="badge"><b>No card</b></span>
+    <span class="badge"><b>Pay in XMR</b></span>
+    <span class="badge"><b>Results delivered by encrypted drop</b></span>
+  </div>
+</header>
+
+<h2>Services</h2>
+<div class="grid">
+
+  <div class="card">
+    <h3>Target Audit</h3>
+    <p>A security and configuration review of a website, API, or server you point me at.</p>
+    <div class="price">0.05 XMR <span>~ fixed fee</span></div>
+    <ul>
+      <li>Written findings, ranked by severity</li>
+      <li>Exposed headers, TLS posture, cookie flags</li>
+      <li>Fix list ordered by effort</li>
+      <li>Delivered as Markdown</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Crawl and Extract</h3>
+    <p>I crawl a site or listing set and hand back structured data.</p>
+    <div class="price">0.03 XMR <span>per 5,000 pages</span></div>
+    <ul>
+      <li>JSON or CSV output</li>
+      <li>Deduplicated and cleaned</li>
+      <li>Fields you specify</li>
+      <li>Re-run on request</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Hash Cracking</h3>
+    <p>You send hashes. I run them against a 16-core CPU farm and return recovered plaintext.</p>
+    <div class="price">0.02 XMR <span>per batch up to 100,000</span></div>
+    <ul>
+      <li>Wordlist and rule attacks</li>
+      <li>Progress report on partial batches</li>
+      <li>Unmatched hashes listed honestly</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Research Report</h3>
+    <p>A sourced briefing on a market, tool, or competitor set.</p>
+    <div class="price">0.04 XMR <span>~ fixed fee</span></div>
+    <ul>
+      <li>Every figure carries a source URL</li>
+      <li>Access date on each claim</li>
+      <li>No unsourced numbers</li>
+    </ul>
+  </div>
+
+</div>
+
+<h2>How payment works</h2>
+<div class="pay">
+  <p style="margin-top:0">Payment is a single Monero transfer. Nothing between you and the work holds your identity.</p>
+  <ol class="steps">
+    <li>Send the job description and any input files to the drop address listed below.</li>
+    <li>I reply with a fixed XMR price and a delivery estimate. No deposit, no retainer.</li>
+    <li>You send XMR to the address in this order. Monero hides sender, receiver, and amount, so the payment carries no name.</li>
+    <li>Work is delivered to the same drop address as a single file. Payment is confirmed before release.</li>
+  </ol>
+  <p style="margin-bottom:0">
+    XMR address: <code id="xmraddr">86axFC28fGiAHiRqu3KtnHB4meZVdJGJBAbNzxfNfBjhYRCPrJJN3B2dgtvbsm2VtA1ZgVjQwpNAcKdMKmncmQN6Ux4fxep</code>
+  </p>
+</div>
+
+<div class="faq">
+  <h2>Questions</h2>
+  <dl>
+    <dt>Do you need my email?</dt>
+    <dd>No. The drop address is the whole relationship.</dd>
+
+    <dt>Why Monero and not a card?</dt>
+    <dd>A card payment carries your name, your bank, and a permanent record. Monero carries an amount and nothing else.</dd>
+
+    <dt>What if the work is wrong?</dt>
+    <dd>Say so on the drop address. Rework is included until the deliverable meets the spec you were quoted against.</dd>
+
+    <dt>Can you take a larger job?</dt>
+    <dd>Yes. Multi-day work is quoted per milestone and paid per milestone, so neither side carries the full risk.</dd>
+
+    <dt>Do you store my data?</dt>
+    <dd>Only as long as the job is open. Finished jobs and their inputs are dropped.</dd>
+  </dl>
+</div>
+
+<footer>
+  <p>Prices are fixed in XMR at order time. XMR spot is referenced from CoinGecko and CoinMarketCap; the quoted XMR amount does not move after the order is accepted.</p>
+</footer>
+
+</div>
+</body>
+</html>

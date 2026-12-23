@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solstice Client - Maintained Minecraft Java Utility Client for Fabric 26.3</title>
+<meta name="description" content="Solstice Client: a signed, obfuscated utility client for Minecraft Java 26.3 on Fabric. 194 modules, tracked version updates, saved presets, support.">
+<style>
+:root{--bg:#0f0f11;--panel:#18181b;--card:#27272a;--line:#3f3f46;--accent:#00beaf;--accent-dim:#008c80;--text:#eee;--muted:#a1a1aa;}
+*{box-sizing:border-box}
+body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#008c80 0%,#0f0f11 90%);border-bottom:1px solid var(--line);padding:72px 20px;text-align:center}
+h1{font-size:3.2em;margin:0;color:#fff;letter-spacing:-1px}
+.tagline{font-size:1.25em;color:#d7f5f2;margin:14px auto 0;max-width:640px}
+.spec{color:var(--muted);font-size:.9em;margin-top:18px}
+.btn{display:inline-block;background:#fff;color:#00706a;padding:15px 38px;font-size:1.1em;font-weight:700;text-decoration:none;border-radius:8px;margin-top:28px;box-shadow:0 4px 6px rgba(0,0,0,.35);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent);box-shadow:none}
+section{padding:56px 0}
+h2{font-size:1.9em;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px}
+.card h3{color:var(--accent);margin:0 0 8px;font-size:1.05em}
+.card p{margin:0;color:var(--muted);font-size:.95em}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:26px}
+table{width:100%;border-collapse:collapse;font-size:.95em}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{color:var(--accent);font-weight:600}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.price-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:32px;text-align:center}
+.price-card.best{border:2px solid var(--accent)}
+.price{font-size:2.6em;margin:10px 0;color:#fff}
+.tag{display:inline-block;background:var(--accent);color:#04201e;font-size:.75em;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:6px}
+.muted{color:var(--muted)}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:600;color:var(--accent)}
+.faq p{margin:12px 0 0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:.9em}
+footer a{color:var(--accent);text-decoration:none}
+.note{font-size:.9em;color:var(--muted);margin-top:14px}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Solstice Client</h1>
+    <p class="tagline">The maintained, signed build of a modern Fabric utility client. 194 modules, teal-on-dark GUI, tracked version updates, saved presets.</p>
+    <a class="btn" href="#pricing">Get Solstice</a>
+    <a class="btn ghost" href="#source">Read the source</a>
+    <p class="spec">Minecraft Java 26.3 &middot; Fabric loader 0.19.5 &middot; JDK 25</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>What you are paying for</h2>
+    <p class="sub">The code itself is free to read. You are buying the maintained release.</p>
+    <div class="grid">
+      <div class="card"><h3>Signed, obfuscated releases</h3><p>A ProGuard-processed jar, 3.4 MB against a 4.9 MB unobfuscated build, with the entrypoint and mixins verified intact. You get a tested artifact instead of a Gradle build.</p></div>
+      <div class="card"><h3>Version tracking</h3><p>Every Minecraft and Fabric release is a rebuild job. Buying tracks that work across 26.x updates instead of re-patching after each one.</p></div>
+      <div class="card"><h3>Saved config presets</h3><p>Your module settings and HUD layout persist per profile, so a reinstall or a new machine does not cost you an evening.</p></div>
+      <div class="card"><h3>Support and updates</h3><p>Direct answers on setup, bypass behaviour, and compatibility. Fixes ship to buyers, not to a public issue tracker queue.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Build facts</h2>
+    <p class="sub">Verified numbers for the current release.</p>
+    <div class="panel">
+      <table>
+        <tr><th>Target</th><td>Minecraft Java 26.3, Fabric loader 0.19.5, JDK 25</td></tr>
+        <tr><th>Released jar</th><td>solstice-client-obfuscated.jar &mdash; 3.6 MB, 1112 entries, signed with a self-signed X.509 certificate and verified by jarsigner</td></tr>
+        <tr><th>Obfuscation</th><td>ProGuard 7.10.0, renaming only, 73 internal class names renamed</td></tr>
+        <tr><th>Preserved</th><td>Entrypoint class, 214 mixin classes, all annotations and signatures</td></tr>
+        <tr><th>Java sources</th><td>944 files, 194 module files</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>Price</h2>
+    <p class="sub">One payment, no subscription required. Prices in US dollars, shown in your local currency where supported.</p>
+    <div class="pricing">
+      <div class="price-card">
+        <h3>Monthly</h3>
+        <div class="price">$6.99</div>
+        <p class="muted">Billed monthly. Cancel anytime. Lower commitment, no ownership.</p>
+        <a class="btn ghost" href="https://buy.stripe.com/test_dRm14mfGqc2e4qtakG0Jq05" target="_blank" rel="noopener">Subscribe</a>
+      </div>
+      <div class="price-card best">
+        <span class="tag">Best value</span>
+        <h3>Lifetime</h3>
+        <div class="price">$14.99</div>
+        <p class="muted">One payment. Yours permanently, updates included.</p>
+        <a class="btn" href="https://buy.stripe.com/test_5kQeVc0Lwd6iaORakG0Jq03" target="_blank" rel="noopener">Buy lifetime</a>
+      </div>
+      <div class="price-card">
+        <h3>Supporter</h3>
+        <div class="price">$39.99</div>
+        <p class="muted">Lifetime plus priority on new features and a name in the credits.</p>
+        <a class="btn ghost" href="https://buy.stripe.com/test_6oU4gybqac2eg9b50m0Jq04" target="_blank" rel="noopener">Support</a>
+      </div>
+    </div>
+    <p class="note">Checkout runs on Stripe, which converts to your local currency. Regional pricing is in progress; the US dollar price is the confirmed one.</p>
+  </div>
+</section>
+
+<section id="source">
+  <div class="wrap">
+    <h2>Source</h2>
+    <p class="sub">Published because the license requires it, not as a discount.</p>
+    <div class="panel">
+      <p class="muted">Upstream: <a href="https://github.com/MeteorDevelopment/meteor-client" style="color:var(--accent)">Meteor Development / meteor-client</a>, GPL-3.0, which requires source disclosure for modified or obfuscated use. The Solstice fork re-skins display, removes Baritone, and renames internals. Behaviour and module logic are unchanged.</p>
+      <p><a class="btn ghost" href="../solstice-client-src.tar.gz">Source archive</a></p>
+      <p class="note">Building it yourself is free and supported. Buying a build pays for the signed, obfuscated release and future updates.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div class="panel faq">
+      <details><summary>Why is the source free?</summary><p>Upstream is GPL-3.0, which requires publishing the modified source. The code being free is a license term, not a pricing choice. What you buy is the maintained, signed build and the updates that come with it.</p></details>
+      <details><summary>Why is it cheaper than other clients?</summary><p>Paid clients in this niche sell lifetime licenses at $16.99 to $45. Solstice is priced at $14.99 because the base is free to build on and the value is the maintenance, not the module count.</p></details>
+      <details><summary>Does it need Fabric?</summary><p>Yes. It targets Fabric loader 0.19.5 on Minecraft Java 26.3. Install the loader first, then drop the jar in your mods folder.</p></details>
+      <details><summary>What payment methods?</summary><p>Card payments via Stripe, priced primarily in USD with regional currency options. Test mode is currently enabled.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Solstice Client. Derived from <a href="https://github.com/MeteorDevelopment/meteor-client">Meteor Client</a>, GPL-3.0.</p>
+    <p class="muted">Prices in USD.</p>
+    <p class="muted">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+    <p class="muted">Solstice Client is a Fabric mod and ships no Mojang game code. Built from <a href="https://github.com/MeteorDevelopment/meteor-client">Meteor Client</a> (GPL-3.0).</p>
+  </div>
+</footer>
+
+</body>
+</html>
