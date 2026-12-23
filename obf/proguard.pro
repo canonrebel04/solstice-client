@@ -43,6 +43,8 @@ Signature,InnerClasses,EnclosingMethod,*Annotation*,MethodParameters,RuntimeVisi
 -keep
 class meteordevelopment.meteorclient.MeteorClient { *; }
 -keep
+class meteordevelopment.meteorclient.MixinPlugin { *; }
+-keep
 class meteordevelopment.meteorclient.modintegration.** { *; }
 -keep
 class meteordevelopment.meteorclient.mixin.** { *; }
