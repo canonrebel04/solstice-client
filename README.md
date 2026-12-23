@@ -10,8 +10,8 @@ A Minecraft Java utility client built from a fork of Meteor Client. The fork kee
 | --- | --- |
 | Product root | /a0/usr/projects/money_making/products/meteor-client-fork |
 | Build command | `./gradlew build --no-daemon` (exit 0) |
-| Build jar | build/libs/meteor-client-26.3-local.jar, 5,005,812 bytes, md5 022f1573a7e09c436bb360d2ed4f2702 (rebuilt 2026-12-20 after font removal) |
-| Obfuscated jar | obf/solstice-client-obfuscated.jar, 3,531,920 bytes, md5 9fc2653bd0f7116520888cbf09e88d96, signed with self-signed X.509 and verified by jarsigner, 1111 entries |
+| Build jar | build/libs/meteor-client-26.3-local.jar, 5,005,812 bytes, md5 022f1573a7e09c436bb360d2ed4f2702 (rebuilt 2026-12-23) |
+| Obfuscated jar | obf/solstice-client-obfuscated.jar, 3,532,933 bytes, md5 23859c2087023d9b0d5daa8fe06ec0fb, signed with self-signed X.509 and verified by jarsigner, 1111 entries |
 | Obfuscator | ProGuard 7.10.0, `-dontoptimize` renaming only, 15 library jars |
 | Jar entries after obfuscation | 1111 after signing (1109 before signing), zip integrity verified |
 | Java files | 944 |
