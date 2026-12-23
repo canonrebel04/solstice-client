@@ -16,3 +16,4 @@ logs
 .idea/*
 !.idea/copyright/*
 !.idea/scopes/*
+obf/solstice-client-obfuscated.jar
