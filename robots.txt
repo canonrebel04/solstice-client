@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://canonrebel04.github.io/solstice-client/sitemap.xml

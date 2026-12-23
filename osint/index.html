@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OSINT Directory — 303 Verified Tools</title>
 <meta name="description" content="A curated, verified directory of 303 open-source intelligence tools across search, maps, people, email, phone and social media. Every link checked live.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <style>
 :root{--bg:#0d1117;--fg:#e6edf3;--accent:#2dd4bf;--card:#161b22;--muted:#8b949e;--border:#21262d}
 *{box-sizing:border-box}
@@ -385,26 +387,9 @@ footer{text-align:center;padding:32px 16px;color:var(--muted);font-size:.8rem;bo
 <div class="wrap">
 <p>Curated from 385 bookmarks &middot; 303 reachable at crawl time.</p>
 <p><a href="../data/links_curated.json">Download full dataset (JSON)</a></p>
+<p>Solstice &mdash; software and data services. OSINT Directory is one product in the line.</p>
 </div>
 </footer>
-<script>
-(function(){
-  var input = document.getElementById('search');
-  var items = document.querySelectorAll('li');
-  var sections = document.querySelectorAll('section');
-  input.addEventListener('input', function() {
-    var q = this.value.toLowerCase().trim();
-    items.forEach(function(li) {
-      var text = li.textContent.toLowerCase();
-      li.classList.toggle('hidden', q.length > 0 && !text.includes(q));
-    });
-    sections.forEach(function(sec) {
-      var visible = sec.querySelectorAll('li:not(.hidden)');
-      sec.style.display = visible.length === 0 ? 'none' : '';
-    });
-  });
-})();
-</script>
-<footer style="border-top:1px solid var(--border);margin-top:48px;padding:24px 0;color:var(--muted);font-size:.9em"><div class="wrap">Solstice &mdash; software and data services. OSINT Directory is one product in the line.</div></footer>
+<script src="search.js"></script>
 </body>
 </html>
