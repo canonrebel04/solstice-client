@@ -10,17 +10,17 @@ A Minecraft Java utility client built from a fork of Meteor Client. The fork kee
 | --- | --- |
 | Product root | /a0/usr/projects/money_making/products/meteor-client-fork |
 | Build command | `./gradlew build --no-daemon` (exit 0) |
-| Build jar | build/libs/meteor-client-26.3-local.jar, 5,005,812 bytes, md5 022f1573a7e09c436bb360d2ed4f2702 (rebuilt 2026-12-20 after font removal) |
-| Obfuscated jar | obf/solstice-client-obfuscated.jar, 3,531,920 bytes, md5 9fc2653bd0f7116520888cbf09e88d96, signed with self-signed X.509 and verified by jarsigner, 1111 entries |
+| Build jar | build/libs/meteor-client-26.4.1-local.jar, 5,042,441 bytes, md5 21ac9bb74db846d020c3447bf5c393f3 (rebuilt 2026-12-23) |
+| Obfuscated jar | obf/solstice-client-obfuscated.jar, 3,572,020 bytes, md5 92d3579dd0a128431da26917ddbe47ad, signed with self-signed X.509 and verified by jarsigner, 1113 entries |
 | Obfuscator | ProGuard 7.10.0, `-dontoptimize` renaming only, 15 library jars |
-| Jar entries after obfuscation | 1111 after signing (1109 before signing), zip integrity verified |
+| Jar entries after obfuscation | 1113 after signing (1111 before signing), zip integrity verified |
 | Java files | 944 |
 | Module files | 194 |
 | Baritone references remaining | 0 (source, resources, gradle, mixins) |
 | Mixin classes preserved | 214 |
 | Entrypoint preserved | meteordevelopment/meteorclient/MeteorClient.class |
 | Upstream | https://github.com/MeteorDevelopment/meteor-client, GPL-3.0 |
-| Minecraft target / JDK / loader | 26.3 / 25 / 0.19.5 |
+| Minecraft target / JDK / loader | 26.4.1 / 25 / 0.20.1 |
 
 ## Re-skin scope (display only)
 

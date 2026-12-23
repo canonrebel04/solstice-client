@@ -14,8 +14,8 @@ shipped jar is obfuscated. Module set and behavior are unchanged.
 | --- | --- |
 | Product root | /a0/usr/projects/money_making/products/meteor-client-fork |
 | Upstream | https://github.com/MeteorDevelopment/meteor-client, GPL-3.0 |
-| Build jar | build/libs/meteor-client-26.3-local.jar, 4.9 MB, md5 532cb5e9d8817c22593d4317142a7aef |
-| Obfuscated jar | obf/solstice-client-obfuscated.jar, 3.4 MB, md5 f363cc68c5d8f800b888c2e996c084bf |
+| Build jar | build/libs/meteor-client-26.4.1-local.jar, 4.8 MB, md5 21ac9bb74db846d020c3447bf5c393f3 |
+| Obfuscated jar | obf/solstice-client-obfuscated.jar, 3.4 MB, md5 92d3579dd0a128431da26917ddbe47ad |
 | Java / module files | 944 / 194 |
 | Baritone references | 0 |
 | Sales page | sales/index.html (written, not deployed) |

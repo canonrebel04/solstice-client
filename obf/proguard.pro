@@ -1,19 +1,19 @@
 -injar
-/a0/usr/projects/money_making/products/meteor-client-fork/build/libs/meteor-client-26.3-local.jar
+/a0/usr/projects/money_making/products/meteor-client-fork/build/libs/meteor-client-26.4.1-local.jar
 -outjars
 /a0/usr/projects/money_making/products/meteor-client-fork/obf/solstice-client-obfuscated.jar
 -libraryjars
-/a0/usr/projects/money_making/products/meteor-client-fork/.gradle/loom-cache/minecraftMaven/net/minecraft/minecraft-merged-f27523f5c3/26.3/minecraft-merged-f27523f5c3-26.3.jar
+/a0/usr/projects/money_making/products/meteor-client-fork/.gradle/loom-cache/minecraftMaven/net/minecraft/minecraft-merged-7a744b8b2f/26.4.1/minecraft-merged-7a744b8b2f-26.4.1.jar
 -libraryjars
-/root/.gradle/caches/modules-2/files-2.1/net.fabricmc/fabric-loader/0.19.5/ff9e65cffca4a67f31523e1807fe0855940fcbfa/fabric-loader-0.19.5.jar
+/root/.gradle/caches/modules-2/files-2.1/net.fabricmc/fabric-loader/0.20.1/7c7f9831e9f27b303d5d08decb5f4258a9f03296/fabric-loader-0.20.1.jar
 -libraryjars
 /a0/usr/projects/money_making/products/meteor-client-fork/build/processIncludeJars/MinecraftAuth-5.0.2.jar
 -libraryjars
 /a0/usr/projects/money_making/products/meteor-client-fork/build/processIncludeJars/discord-ipc-1.1.jar
 -libraryjars
-/a0/usr/projects/money_making/products/meteor-client-fork/build/processIncludeJars/fabric-api-base-2.0.6+fcdff87f5d.jar
+/a0/usr/projects/money_making/products/meteor-client-fork/build/processIncludeJars/fabric-api-base-2.2.0+d014d2f6ed.jar
 -libraryjars
-/a0/usr/projects/money_making/products/meteor-client-fork/build/processIncludeJars/fabric-resource-loader-v1-3.0.4+ba0d6c0d5d.jar
+/a0/usr/projects/money_making/products/meteor-client-fork/build/processIncludeJars/fabric-resource-loader-v1-3.1.9+d014d2f6ed.jar
 -libraryjars
 /a0/usr/projects/money_making/products/meteor-client-fork/build/processIncludeJars/gson-1.9.2.jar
 -libraryjars
@@ -42,6 +42,8 @@ Signature,InnerClasses,EnclosingMethod,*Annotation*,MethodParameters,RuntimeVisi
 -ignorewarnings
 -keep
 class meteordevelopment.meteorclient.MeteorClient { *; }
+-keep
+class meteordevelopment.meteorclient.MixinPlugin { *; }
 -keep
 class meteordevelopment.meteorclient.modintegration.** { *; }
 -keep
